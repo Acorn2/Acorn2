@@ -132,24 +132,50 @@
   - 数据分析与可视化
 - **开发心得**: 这个项目让我深入理解了如何设计面向普通用户的健康管理系统，以及如何通过数据可视化提升用户体验
 
-## 📊 GitHub 统计
+### PDF文献智能分析服务 📚
+- **项目简介**: 基于FastAPI的现代化智能文档分析系统，集成LangChain Agent能力，提供PDF文档的智能上传、解析、问答、摘要生成等功能
+- **个人贡献**: 独立完成从架构设计到全栈开发的全过程，实现了从混乱单体架构到现代化分层架构的深度重构
+- **技术架构**:
+  - 后端: FastAPI 0.104.1 + SQLAlchemy 2.0.23 + PostgreSQL
+  - AI框架: LangChain 0.1.20 + 通义千问 + OpenAI
+  - 向量数据库: Qdrant 1.7.1
+  - 文档处理: PyMuPDF + unstructured
+  - 存储: 本地存储 + 腾讯云COS
+- **核心功能**:
+  - 智能Agent对话系统，支持工具链式调用和多轮对话
+  - 完整的知识库管理与文档处理流程
+  - 多种查询模式：基础查询、混合检索、增强检索
+  - 依赖注入系统和统一异常处理
+  - 健康检查与系统监控
+- **开发亮点**:
+  - 清晰的四层架构设计（API层→服务层→核心层→数据层）
+  - 基于LangChain的完整Agent实现，具备真正的智能对话能力
+  - 企业级特性：双存储策略、智能缓存、异步处理队列
+  - 类型安全的配置管理和自动API文档生成
+- **开发心得**: 通过这个项目深入学习了AI Agent技术和现代化架构设计，实现了从传统CRUD系统到智能化平台的技术跃升
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Acorn2&show_icons=true&theme=radical&include_all_commits=true&count_private=true&cache_seconds=1800"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Acorn2&layout=compact&langs_count=7&theme=radical&cache_seconds=1800"/>
-</div>
 
-## 🏆 GitHub 奖杯
+### ReadCover隐蔽阅读工具 📖
+- **项目简介**: 一款专业的隐蔽阅读工具，通过完美模拟Microsoft Word界面，让用户能够在办公环境下进行伪装阅读
+- **个人贡献**: 从创意构思到技术实现，独立完成全部开发工作，创新性地解决了职场隐蔽学习的痛点需求
+- **技术架构**:
+  - 前端: Vue 3 + TypeScript + Vite
+  - UI框架: Tailwind CSS + Headless UI
+  - PWA: Vite PWA Plugin + Service Worker
+  - 状态管理: Pinia + Pinia Persist
+  - 存储: IndexedDB (Dexie.js) + localStorage
+- **核心功能**:
+  - **智能伪装系统**: 基于CSS精确模拟Microsoft Word UI，支持多种办公软件界面
+  - **极速安全防护**: 0.1秒老板键，全局事件监听和智能检测
+  - **专业阅读体验**: 支持TXT和EPUB格式，智能书签和阅读历史
+  - **PWA桌面应用**: 一键安装，跨平台兼容，完全本地运行
+- **技术亮点**:
+  - 100%本地存储，零网络传输，完全匿名使用
+  - 多层存储策略和性能优化（虚拟滚动、增量渲染）
+  - 完整的TypeScript类型系统和模块化设计
+- **访问地址**: [https://www.readcover.cn/](https://www.readcover.cn/)
+- **开发心得**: 通过这个项目学会了如何将创新想法转化为实用产品，深入掌握了PWA技术和现代前端工程化开发流程
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Acorn2&theme=onedark&row=1&column=6">
-</div>
-
-## 🔥 活跃度
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Acorn2&theme=dark&cache_seconds=1800">
-</div>
 
 ## 📈 贡献图
 
