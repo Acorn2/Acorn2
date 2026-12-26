@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="128" viewBox="0 0 430 128" role="img" aria-label="通辽宇宙知识库">
+  <rect x="0.5" y="0.5" width="429" height="127" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="18" width="3.5" height="22" rx="1.75" fill="#2b7fd8"/>
+  <text x="18" y="34" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">通辽宇宙知识库</text>
+  <rect x="328" y="18" width="84" height="22" rx="11" fill="#21262d"/>
+  <text x="370.0" y="33" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500">Web 全栈</text>
+
+  <text x="18" y="62" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5">持续维护的互动资料库：47 小国、114 狠人、500+ 梗</text>
+  <text x="18" y="81" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5">支持地图可视化与全文检索，日均约 200 UV 访问</text>
+
+  <line x1="18" y1="96" x2="412" y2="96" stroke="#21262d" stroke-width="1"/>
+  <circle cx="24" cy="111" r="4.5" fill="#2b7fd8"/>
+  <text x="35" y="115" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Vue / Node / MongoDB</text>
+  <text x="412" y="115" text-anchor="end" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">tongliaouniverse.cn ↗</text>
+</svg>
