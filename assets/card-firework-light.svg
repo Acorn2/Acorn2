@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="128" viewBox="0 0 430 128" role="img" aria-label="云上花火">
+  <rect x="0.5" y="0.5" width="429" height="127" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="18" width="3.5" height="22" rx="1.75" fill="#e34c26"/>
+  <text x="18" y="34" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">云上花火</text>
+  <rect x="315" y="18" width="97" height="22" rx="11" fill="#f0f3f6"/>
+  <text x="363.5" y="33" text-anchor="middle" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500">WebGL 2</text>
+
+  <text x="18" y="62" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5">4 套夜景互动烟花与烟花小铺，可寄定时拆开烟花信</text>
+  <text x="18" y="81" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5">支持城市共燃地图与浏览器本地导出 8 秒视频</text>
+
+  <line x1="18" y1="96" x2="412" y2="96" stroke="#e5e9ef" stroke-width="1"/>
+  <circle cx="24" cy="111" r="4.5" fill="#e34c26"/>
+  <text x="35" y="115" fill="#6e7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">Three.js / Vue 3</text>
+  <text x="412" y="115" text-anchor="end" fill="#2b7fd8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">yunyanhua.top ↗</text>
+</svg>

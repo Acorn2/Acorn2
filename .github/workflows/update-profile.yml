@@ -2,7 +2,7 @@ name: Update GitHub Profile Assets
 
 on:
   schedule:
-    # 每天北京时间 08:30 自动更新贪吃蛇动画、提交统计与工作年限
+    # 每天北京时间 08:30 自动更新贡献贪吃蛇动画与动态工龄
     - cron: "30 0 * * *"
   workflow_dispatch:
 
@@ -29,10 +29,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Regenerate dynamic Hero, Stats & Project Cards
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_PROFILE_USER: ${{ github.repository_owner }}
+      - name: Regenerate dynamic Hero & Product Cards
         run: python3 scripts/generate_profile_assets.py
 
       - name: Commit updated SVG assets
@@ -44,5 +41,5 @@ jobs:
             echo "No profile asset changes to commit."
             exit 0
           fi
-          git commit -m "chore: update profile snake, stats and dynamic tenure"
+          git commit -m "chore: update profile snake and dynamic tenure"
           git push
